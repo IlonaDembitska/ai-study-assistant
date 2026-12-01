@@ -1,11 +1,11 @@
 import { expect, test } from '@playwright/test';
 
-test('головна сторінка показує назву курсу та завдання студента', async ({ page }, testInfo) => {
+test('головна сторінка описує AI Study Assistant і показує результати', async ({ page }, testInfo) => {
   await page.goto('/');
 
-  await expect(page.getByRole('heading', { name: 'Агентна інженерія' })).toBeVisible();
-  await expect(page.getByText('Стартовий шаблон')).toBeVisible();
-  await expect(page.getByText('Ваше завдання: додати ендпоінт /api/health')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'AI Study Assistant' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Результати на 15 запитах' })).toBeVisible();
+  await expect(page.getByRole('cell', { name: '11/15' })).toBeVisible();
 
   // Скріншот як доказ: лишається артефактом у test-results/.
   const screenshotPath = testInfo.outputPath('home.png');

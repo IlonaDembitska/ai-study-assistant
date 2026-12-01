@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import { describe, expect, it } from 'vitest';
 
 import RootLayout, { metadata } from '../app/layout';
-import HomePage, { COURSE_TITLE, COURSE_SUBTITLE, TASK_HINT } from '../app/page';
+import HomePage from '../app/page';
 
 /** Рекурсивно збирає весь текст із дерева React-елементів. */
 function collectText(node: ReactNode): string[] {
@@ -24,13 +24,12 @@ describe('app/page.tsx', () => {
     expect(isValidElement(HomePage())).toBe(true);
   });
 
-  it('містить назву курсу, підпис і формулювання завдання', () => {
+  it('містить назву проєкту, результати вимірювань і посилання на репозиторій', () => {
     const text = collectText(HomePage()).join(' ');
 
-    expect(text).toContain(COURSE_TITLE);
-    expect(text).toContain(COURSE_SUBTITLE);
-    expect(text).toContain(TASK_HINT);
-    expect(text).toContain('/api/health');
+    expect(text).toContain('AI Study Assistant');
+    expect(text).toContain('11/15');
+    expect(text).toContain('github.com/IlonaDembitska/ai-study-assistant');
   });
 });
 
