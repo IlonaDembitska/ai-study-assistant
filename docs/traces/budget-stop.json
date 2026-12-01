@@ -1,0 +1,48 @@
+{
+  "question": "Порівняй пошук за ембедінгами, BM25 і RRF і поясни, як вони працюють разом.",
+  "model": "ollama:qwen3.5:4b",
+  "at": "2026-12-01T22:53:44.966Z",
+  "runs": [
+    {
+      "limits": {
+        "maxSteps": 1
+      },
+      "stop": "max-steps",
+      "steps": 1,
+      "usage": {
+        "inputTokens": 869,
+        "cachedTokens": 0,
+        "outputTokens": 207
+      },
+      "served": [
+        "03-rag-hybrid#0003",
+        "03-rag-hybrid#0000",
+        "03-rag-hybrid#0004",
+        "03-rag-hybrid#0005",
+        "03-rag-hybrid#0001",
+        "06-kontekstna-inzheneriia#0000",
+        "04-mcp#0000",
+        "05-evals#0000"
+      ]
+    },
+    {
+      "limits": {
+        "tokenBudget": 500
+      },
+      "stop": "token-budget",
+      "steps": 1,
+      "usage": {
+        "inputTokens": 869,
+        "cachedTokens": 865,
+        "outputTokens": 123
+      },
+      "served": [
+        "03-rag-hybrid#0004",
+        "03-rag-hybrid#0005",
+        "03-rag-hybrid#0001",
+        "03-rag-hybrid#0000",
+        "03-rag-hybrid#0003"
+      ]
+    }
+  ]
+}
