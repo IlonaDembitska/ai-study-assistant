@@ -73,3 +73,6 @@ npm run budget-stop               # доказ зупинки за бюджет�
 | Траси прогонів | `docs/traces/` |
 | Вартість | `docs/cost.md` |
 | Дані і їхнє джерело | `data/materials/`, `data/README.md` |
+
+
+Сторінка проєкту: https://ai-study-assistant-two-olive.vercel.app
