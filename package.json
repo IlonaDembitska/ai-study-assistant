@@ -21,7 +21,8 @@
     "index": "tsx scripts/build-index.ts",
     "ask": "tsx scripts/ask.ts",
     "evals": "tsx evals/run.ts",
-    "budget-stop": "tsx scripts/budget-stop.ts"
+    "budget-stop": "tsx scripts/budget-stop.ts",
+    "index:gemini": "tsx scripts/build-index-gemini.ts"
   },
   "dependencies": {
     "next": "^16.3.4",

@@ -1,8 +1,10 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  // Порожня конфігурація за замовчуванням — навмисно.
-  // Студенти додають сюди налаштування в міру потреби.
+  // Індекс для живого демо читається з диска в серверній функції — додаємо його до збірки.
+  outputFileTracingIncludes: {
+    '/api/ask': ['./data/index.gemini.json'],
+  },
 };
 
 export default nextConfig;
