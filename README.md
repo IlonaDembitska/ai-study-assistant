@@ -79,3 +79,6 @@ npm run budget-stop               # доказ зупинки за бюджет�
 
 
 Сторінка проєкту: https://ai-study-assistant-two-olive.vercel.app
+
+
+Сторінка проєкту: https://ai-study-assistant-two-olive.vercel.app
